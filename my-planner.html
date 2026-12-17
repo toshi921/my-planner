@@ -71,14 +71,53 @@ body,button,input,select,textarea{
 .weekly-mini-grid button.mini-today{box-shadow:inset 0 0 0 2px #17375e}
 .weekly-mini-grid button:active{background:#dbeafa}
 @media(max-width:699px){.weekly-shift{gap:7px}.weekly-shift strong{max-width:53%}}
-.cloudbar{padding:10px 15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#e9f5f0;border-bottom:1px solid #c9e5d9;font-size:12px}.cloudbar span{flex:1;min-width:160px}.cloudbar button{padding:8px 10px;border:1px solid #86b4a3;background:#fff;border-radius:9px;font-weight:700}.cloudlock[hidden]{display:none}.cloudlock{position:fixed;inset:0;background:#f6f8fb;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px}.cloudlock>div{max-width:430px;background:white;border-radius:16px;padding:28px;box-shadow:0 4px 25px #10223822;line-height:1.8}.cloudlock button{padding:12px;border:0;background:#3178c6;color:#fff;border-radius:10px;font-weight:700;width:100%;margin-top:10px}.cloudlock small{display:block;color:#65768a;margin-top:10px}body.locked .app{visibility:hidden}.weekly-events{white-space:normal;line-height:1.3}.weekly-events div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.weekly-day{height:auto!important;max-height:none!important;min-height:80px!important}.task-row{display:flex;align-items:center;gap:8px;margin:9px 0}.task-row select{flex:1;min-width:0;padding:9px;border:1px solid #cfd8e3;border-radius:8px}.task-row button{padding:7px}.task-strike{text-decoration:line-through;color:#8793a3}.day .range-event{display:block;background:var(--event-color,#d8e9fb);color:#17334b;font-size:10px;min-height:15px;white-space:nowrap;overflow:hidden;text-overflow:clip;margin:2px -2px;padding:2px 3px;border-radius:0}.day .range-start{border-radius:6px 0 0 6px}.day .range-end{border-radius:0 6px 6px 0}.day .task-mini{display:block;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#365d78}.day{overflow:hidden}.day .range-event{margin-left:-4px;margin-right:-4px}.day .range-start{margin-left:0}.day .range-end{margin-right:0}.day .colored-event{background:var(--event-color,#8BC8ED);color:#17334b}.event-palette{display:flex;gap:9px;flex-wrap:wrap;padding:8px 0}.event-color input{position:absolute;opacity:0}.event-color span{display:block;width:32px;height:32px;border-radius:9px;background:var(--swatch);border:2px solid #fff;box-shadow:0 0 0 1px #aebdcb;cursor:pointer}.event-color input:checked+span{box-shadow:0 0 0 3px #243e60}.shift.changed{background:#bde6cb!important}.shift.planned{background:#f9d5ac!important}.todo-filter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 0 14px}.todo-filter label{font-weight:700;display:flex;align-items:center;gap:7px}.todo-filter input{width:18px;height:18px}.todo-filter small{color:#64748b}
+.weekly-events{white-space:normal;line-height:1.3}.weekly-events div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.weekly-day{height:auto!important;max-height:none!important;min-height:80px!important}.task-row{display:flex;align-items:center;gap:8px;margin:9px 0}.task-row select{flex:1;min-width:0;padding:9px;border:1px solid #cfd8e3;border-radius:8px}.task-row button{padding:7px}.task-strike{text-decoration:line-through;color:#8793a3}.day .range-event{display:block;background:var(--event-color,#d8e9fb);color:#17334b;font-size:10px;min-height:15px;white-space:nowrap;overflow:hidden;text-overflow:clip;margin:2px -2px;padding:2px 3px;border-radius:0}.day .range-start{border-radius:6px 0 0 6px}.day .range-end{border-radius:0 6px 6px 0}.day .task-mini{display:block;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#365d78}.day{overflow:hidden}.day .range-event{margin-left:-4px;margin-right:-4px}.day .range-start{margin-left:0}.day .range-end{margin-right:0}.day .colored-event{background:var(--event-color,#8BC8ED);color:#17334b}.event-palette{display:flex;gap:9px;flex-wrap:wrap;padding:8px 0}.event-color input{position:absolute;opacity:0}.event-color span{display:block;width:32px;height:32px;border-radius:9px;background:var(--swatch);border:2px solid #fff;box-shadow:0 0 0 1px #aebdcb;cursor:pointer}.event-color input:checked+span{box-shadow:0 0 0 3px #243e60}.shift.changed{background:#bde6cb!important}.shift.planned{background:#f9d5ac!important}.todo-filter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 0 14px}.todo-filter label{font-weight:700;display:flex;align-items:center;gap:7px}.todo-filter input{width:18px;height:18px}.todo-filter small{color:#64748b}
 .daynum.saturday,.weekly-date.saturday,.mini-sat{color:#1767c1!important}
 .daynum.holiday,.weekly-date.holiday,.mini-sun{color:#d32f2f!important}
 .todo-normal{font-weight:400!important}.todo-high{color:#cb2525!important}.todo-low{color:#8995a4!important}.todo-bold{font-weight:800!important}.todo-thin{font-weight:300!important}
 .quick-add{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.quick-add button{padding:7px 9px;border:1px solid #b7c7d7;border-radius:8px;background:white;color:#28445f;font-size:12px}
 
 .life-panel{margin-top:12px;padding:10px}.life-panel textarea,#homeArea textarea,#diaryArea textarea{width:100%;box-sizing:border-box;resize:vertical}.viewtabs{flex-wrap:wrap}.life-panel select{max-width:120px}.life-panel .weekly-field{margin-bottom:8px}
-</style></head><body><main class="app"><header><div class="top"><div><div class="brand">MY PLANNER · Ver.1.3.0</div><div class="title" id="monthTitle"></div></div><div class="nav"><button class="iconbtn" id="prev" aria-label="前の月">‹</button><button class="today" id="todayBtn">今月</button><button class="iconbtn" id="next" aria-label="次の月">›</button></div></div><div class="viewtabs"><button id="homeView" type="button">トップ</button><button id="diaryView" type="button">日記</button><button id="monthView" class="active" type="button">月間</button><button id="weekView" type="button">週間</button><button id="todoView" type="button">ToDo</button></div><div class="hint">日付をタップ → 予定一覧 ／ 予定をタップ → 詳細・編集</div></header><div class="cloudbar"><span id="cloudStatus">🔒 ログイン待ち</span><button id="cloudLogin" type="button">Googleでログイン</button><button id="cloudLogout" type="button" hidden>ログアウト</button></div><div class="setupbar"><p id="rosterStatus">輪番：未設定</p><button id="rosterBtn">⚙ 輪番を設定</button></div><div class="backupbar"><button id="exportData" type="button">⬇ データを書き出す</button><button id="importData" type="button">⬆ データを読み込む</button><input id="importFile" type="file" accept=".json,application/json" hidden><small>JSONバックアップは同期とは別に保管してください。</small></div><section id="homeArea" class="bottom" hidden></section><section id="diaryArea" class="bottom" hidden></section><div id="monthlyArea"><div class="weekdays"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div><div class="calendar" id="calendar"></div></div><section id="weeklyArea" class="weekly-area" hidden></section><section id="todoArea" class="bottom" hidden></section><section class="bottom" id="monthlyBottom"><div class="section-title"><h2 id="selectedTitle"></h2><button class="primary" id="add">＋ 予定を追加</button><span id="monthlyQuick"></span></div><div id="dayEntries"></div><div id="monthGoals"></div></section><div class="footer">MY PLANNER · データはクラウド同期されます。定期的にJSONバックアップを保存してください。</div></main><div id="modal"></div><div class="cloudlock" id="cloudLock"><div><h2>🔒 マイプランナー</h2><p>予定を表示するには、自分のGoogleアカウントでログインしてください。</p><button id="lockLogin">Googleでログイン</button><small id="lockMessage">ログイン後、初回だけデータの同期方法を選びます。</small></div></div><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
+
+/* Monthly habit tracker: fixed habit and rate columns, scrollable date columns. */
+.habit-panel{margin-top:14px}
+.habit-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px}
+.habit-tools .note{margin:0;flex:1 1 260px}
+.habit-scroll{overflow-x:auto;overscroll-behavior-inline:contain;max-width:100%;-webkit-overflow-scrolling:touch}
+.habit-table{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%;font-size:13px;table-layout:fixed}
+.habit-table th,.habit-table td{border-right:1px solid #dce5ef;border-bottom:1px solid #dce5ef;text-align:center;padding:0;height:38px;background:#fff}
+.habit-table thead th{height:46px;background:#f0f4f8;font-weight:750}
+.habit-table th.habit-name,.habit-table td.habit-name{position:sticky;left:0;min-width:144px;width:144px;max-width:144px;text-align:left;padding:7px 8px;background:#f8fafc;z-index:2;overflow-wrap:anywhere;box-shadow:2px 0 3px #17375e12}
+.habit-table .habit-rate{position:sticky;right:0;min-width:67px;width:67px;background:#f8fafc;z-index:2;font-weight:800;padding:4px;box-shadow:-2px 0 3px #17375e12}
+.habit-table .habit-rate small{display:block;font-size:10px;color:#64758a;font-weight:400}
+.habit-table .habit-date{min-width:39px;width:39px}
+.habit-table .habit-off{background:#fff0d8}
+.habit-table .habit-date span{display:block;font-size:11px}
+.habit-table .habit-current{box-shadow:inset 0 0 0 2px #3178c6}
+.habit-table td input[type=checkbox]{height:20px;width:20px;margin:4px;vertical-align:middle;accent-color:#3178c6;cursor:pointer}
+.habit-state{border:0;background:none;width:100%;min-height:37px;color:#708096;font-size:18px;display:flex;align-items:center;justify-content:center}
+.habit-state .habit-box{width:20px;height:20px;border:1.6px solid #8799ad;border-radius:4px;line-height:18px;color:#fff;background:white;font-size:15px;font-weight:800}
+.habit-state.done .habit-box{background:#3178c6;border-color:#3178c6}
+.habit-book{display:block;width:100%;height:100%;min-height:37px;max-width:100%;border:0;background:#eaf3fc;color:#17375e;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px;text-align:left}
+.habit-table .habit-book-cell{background:#eaf3fc}
+.habit-caption{padding:10px 12px;margin:0}
+.habit-manage-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.habit-manage-row strong{flex:1;overflow-wrap:anywhere}
+.habit-manage-row small{color:var(--sub);white-space:nowrap}
+.diary-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.diary-nav input{min-width:0;padding:9px 7px;border:1px solid #cfd8e3;border-radius:9px;color:var(--ink);background:#fff}
+@media(max-width:500px){.habit-table th.habit-name,.habit-table td.habit-name{min-width:108px;width:108px;max-width:108px;font-size:12px}.habit-table .habit-rate{min-width:53px;width:53px;font-size:12px}.habit-table .habit-date{min-width:39px}.habit-tools .weekly-add{min-height:38px}.habit-panel .weekly-panel-title{font-size:14px}}
+
+.habit-table{--habit-name-width:144px;--habit-day-width:39px;--habit-rate-width:67px;width:calc(var(--habit-name-width) + var(--habit-day-width) * var(--habit-cols) + var(--habit-rate-width))}
+.habit-col-name{width:var(--habit-name-width)}
+.habit-col-day{width:var(--habit-day-width)}
+.habit-col-rate{width:var(--habit-rate-width)}
+.habit-table .habit-date{width:var(--habit-day-width);min-width:var(--habit-day-width)}
+.habit-table .habit-date .holiday{color:#d32f2f}.habit-table .habit-date .saturday{color:#1767c1}
+@media(min-width:1000px){.habit-table{--habit-day-width:24px}.habit-table td input[type=checkbox]{width:17px;height:17px;margin:0}.habit-state .habit-box{width:17px;height:17px;line-height:15px}.habit-table .habit-date{font-size:12px}}
+@media(max-width:500px){.habit-table{--habit-name-width:108px;--habit-rate-width:53px}}
+.cloudbar{padding:10px 15px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#e9f5f0;border-bottom:1px solid #c9e5d9;font-size:12px}.cloudbar span{flex:1;min-width:160px}.cloudbar button{padding:8px 10px;border:1px solid #86b4a3;background:#fff;border-radius:9px;font-weight:700}.cloudlock[hidden]{display:none}.cloudlock{position:fixed;inset:0;background:#f6f8fb;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px}.cloudlock>div{max-width:430px;background:white;border-radius:16px;padding:28px;box-shadow:0 4px 25px #10223822;line-height:1.8}.cloudlock button{padding:12px;border:0;background:#3178c6;color:#fff;border-radius:10px;font-weight:700;width:100%;margin-top:10px}.cloudlock small{display:block;color:#65768a;margin-top:10px}body.locked .app{visibility:hidden}
+.cloudbar button[hidden]{display:none}.cloudbar button:disabled{opacity:.55;cursor:wait}.cloudlock small{overflow-wrap:anywhere}.cloudlock button:disabled{opacity:.6}</style></head><body class="locked"><main class="app"><header><div class="top"><div><div class="brand">MY PLANNER · Ver.1.4.1</div><div class="title" id="monthTitle"></div></div><div class="nav"><button class="iconbtn" id="prev" aria-label="前の月">‹</button><button class="today" id="todayBtn">今月</button><button class="iconbtn" id="next" aria-label="次の月">›</button></div></div><div class="viewtabs"><button id="homeView" type="button">トップ</button><button id="diaryView" type="button">日記</button><button id="monthView" class="active" type="button">月間</button><button id="weekView" type="button">週間</button><button id="todoView" type="button">ToDo</button></div><div class="hint">日付をタップ → 予定一覧 ／ 予定をタップ → 詳細・編集</div></header><div class="cloudbar"><span id="cloudStatus">🔒 ログイン待ち</span><button id="cloudLogin" type="button">Googleでログイン</button><button id="cloudRetry" type="button" hidden>再同期</button><button id="cloudLogout" type="button" hidden>ログアウト</button></div><div class="setupbar"><p id="rosterStatus">輪番：未設定</p><button id="rosterBtn">⚙ 輪番を設定</button></div><div class="backupbar"><button id="exportData" type="button">⬇ データを書き出す</button><button id="importData" type="button">⬆ データを読み込む</button><input id="importFile" type="file" accept=".json,application/json" hidden><small>JSONバックアップはクラウド同期とは別に保管してください。</small></div><section id="homeArea" class="bottom" hidden></section><section id="diaryArea" class="bottom" hidden></section><div id="monthlyArea"><div class="weekdays"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div><div class="calendar" id="calendar"></div></div><section id="weeklyArea" class="weekly-area" hidden></section><section id="todoArea" class="bottom" hidden></section><section class="bottom" id="monthlyBottom"><div class="section-title"><h2 id="selectedTitle"></h2><button class="primary" id="add">＋ 予定を追加</button><span id="monthlyQuick"></span></div><div id="dayEntries"></div><div id="monthGoals"></div><div id="monthHabits"></div><div id="monthReview"></div></section><div class="footer">MY PLANNER · Googleログインで自動同期。定期的にJSONバックアップを保存してください。</div></main><div id="modal"></div><div class="cloudlock" id="cloudLock"><div><h2>🔒 マイプランナー</h2><p>予定を表示するには、自分のGoogleアカウントでログインしてください。</p><button id="lockLogin">Googleでログイン</button><small id="lockMessage">以前と同じGoogleアカウントでログインしてください。</small></div></div><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import {getAuth,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import {getFirestore,doc,getDoc,onSnapshot,runTransaction} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
 const firebaseConfig={apiKey:"AIzaSyCQnVAcQOP8_HEAus_m1RsLprwpXkR9O3w",authDomain:"my-planner-76d2d.firebaseapp.com",projectId:"my-planner-76d2d",storageBucket:"my-planner-76d2d.firebasestorage.app",messagingSenderId:"396886202473",appId:"1:396886202473:web:c95886690bb6506b98aaf8"};
@@ -204,7 +243,7 @@ function quarterlyOpen(dateStr,n){
 function baseShift(d){const dt=key(year,month,d);if(!roster?.anchor||!Array.isArray(roster.days)||roster.days.length!==28)return {base:'未設定',mode:'unset',duty:'',start:'',end:''};const n=numberAt(dt);if(quarterlyOpen(dt,n))return {base:'空番',mode:'open',duty:'',start:'',end:''};if([5,6,12,13,19,20,26,27].includes(n))return {base:'公休',mode:'off',duty:'',start:'',end:''};const kind=dayKind(year,month,d);if(kind==='newyear')return {base:'空番',mode:'open',duty:'',start:'',end:''};const source=kind==='weekday'?roster.days:(roster[kind]||seededDays(kind));const entry=midDefaults(source[n]||{});if(!entry.duty)return {base:'空番',mode:'open',duty:'',start:'',end:''};return {base:entry.duty,mode:'normal',duty:entry.duty,start:entry.start||'',end:entry.end||'',midStart:entry.midStart||'',midEnd:entry.midEnd||''}}
 function getDay(d){const k=key(year,month,d);return {shift:store[k]?.shift||baseShift(d),events:eventsAt(k)}}
 function isHolidayDate(dt){return dt.getDay()===0||['holiday','newyear'].includes(dayKind(dt.getFullYear(),dt.getMonth(),dt.getDate()))}
-function eventsAt(k){const out=[];for(const [source,record] of Object.entries(store)){if(source==='__quickTemplates'||source==='__life')continue;for(let i=0;i<(record?.events||[]).length;i++){const e=record.events[i],start=e.startDate||source,end=e.endDate||source;if(start<=k&&k<=end)out.push({...e,_source:source,_index:i})}}return out.sort((a,b)=>(a.startDate||a._source).localeCompare(b.startDate||b._source))}
+function eventsAt(k){const out=[];for(const [source,record] of Object.entries(store)){if(source.startsWith('__'))continue;for(let i=0;i<(record?.events||[]).length;i++){const e=record.events[i],start=e.startDate||source,end=e.endDate||source;if(start<=k&&k<=end)out.push({...e,_source:source,_index:i})}}return out.sort((a,b)=>(a.startDate||a._source).localeCompare(b.startDate||b._source))}
 function eventClock(e){return e.allDay?'終日':e.startTime&&e.endTime?`${e.startTime}〜${e.endTime}`:e.time||'時間指定なし'}
 function eventBar(e,k){
  const start=e.startDate||e._source,end=e.endDate||e._source;
@@ -216,7 +255,7 @@ function eventBar(e,k){
 
 function openRoster(kind='weekday'){let source=kind==='weekday'?(roster?.days||Array.from({length:28},()=>({duty:'',start:'',end:''}))):(roster?.[kind]||seededDays(kind));let initial=source.map(midDefaults);let anchor=roster?.anchor||key(year,month,1);show(head('28日輪番の設定')+`<div class="roster-tabs"><button type="button" class="secondary" id="tabWeek">平日</button><button type="button" class="secondary" id="tabSat">土曜</button><button type="button" class="secondary" id="tabHoliday">日祝</button></div><p class="note">現在編集中：<strong>${{weekday:'平日',sat:'土曜',holiday:'日祝'}[kind]}</strong>。基準日には「輪番①に当たる日」を入力してください。①〜⑤勤務・⑥⑦公休を4回繰り返します。中休ダイヤは中間開放の開始・終了も登録できます。平日・土曜・日祝を自動判別します。公休日は四半期ごとに自動移動します。実際の表と照合して使用してください。</p><form id="rosterForm"><label class="field">輪番①の基準日<input name="anchor" type="date" required value="${esc(anchor)}"></label><div class="rostergrid">${initial.map((x,i)=>`<div class="rosteritem ${i%7>=5?'off':''}"><strong>${i+1<10?'0':''}${i+1} ${i%7>=5?'公休':'勤務日'}</strong>${i%7>=5?'<small>固定公休（試作）</small>':`<input name="d${i}" placeholder="ダイヤ名／空欄なら空番" value="${esc(x.duty||'')}"><input name="s${i}" type="time" value="${esc(x.start||'')}"><input name="e${i}" type="time" value="${esc(x.end||'')}"><small>中間開放（中休のみ）</small><input name="ms${i}" type="time" aria-label="中間開放開始" value="${esc(x.midStart||'')}"><input name="me${i}" type="time" aria-label="中間開放終了" value="${esc(x.midEnd||'')}">`}</div>`).join('')}</div><div class="setupactions"><button type="submit" class="primary">輪番を保存</button><button type="button" class="secondary" data-close>キャンセル</button></div></form>`);$('rosterForm').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target);for(let i=0;i<28;i++){let a=f.get('ms'+i),b=f.get('me'+i),st=f.get('s'+i),en=f.get('e'+i);if(Boolean(a)!==Boolean(b)){alert('中間開放の開始と終了は両方入力してください（輪番'+(i+1)+'）。');return}if(a&&!(minutes(st)<=minutes(a)&&minutes(a)<minutes(b)&&minutes(b)<=minutes(en))){alert('中間開放の時刻を確認してください（輪番'+(i+1)+'）。');return}}const entries=Array.from({length:28},(_,i)=>({duty:f.get('d'+i)||'',start:f.get('s'+i)||'',end:f.get('e'+i)||'',midStart:f.get('ms'+i)||'',midEnd:f.get('me'+i)||''}));roster={...(roster||{}),anchor:f.get('anchor')};if(kind==='weekday')roster.days=entries;else roster[kind]=entries;localStorage.setItem(rosterKey,JSON.stringify(roster));queueCloudSave();close();render()};$('tabWeek').onclick=()=>openRoster('weekday');$('tabSat').onclick=()=>openRoster('sat');$('tabHoliday').onclick=()=>openRoster('holiday');document.querySelectorAll('[data-close]').forEach(b=>b.onclick=close)}
 function lines(s){if(s.mode==='paid')return [s.base||s.duty||'勤務','計画'];if(s.mode==='off')return ['公休'];if(s.mode==='unset')return ['輪番未設定'];if(s.mode==='open')return ['空番'];if(s.mode==='assigned')return [s.base||'空番',s.duty||'ダイヤ未設定',s.start||'—',s.end||'—'];return [s.duty||s.base||'勤務',s.start||'—',s.end||'—']}
-function render(){if(view==='home'){renderHome();return}if(view==='diary'){renderDiary();return}if(view==='week'){renderWeekly();return}if(view==='todo'){renderTodos();return} $('rosterStatus').textContent=roster?.anchor?'輪番：設定済み（基準日 '+roster.anchor+'）':'輪番：未設定（設定すると自動表示）'; $('monthTitle').textContent=`${year}年 ${month+1}月`;const first=new Date(year,month,1).getDay(),days=new Date(year,month+1,0).getDate(),total=Math.ceil((first+days)/7)*7;let html='';for(let i=0;i<total;i++){const d=i-first+1;if(d<1||d>days){html+='<div class="day outside"></div>';continue}const data=getDay(d),s=data.shift,items=lines(s),room=Math.max(0,6-items.length);const today=year===now.getFullYear()&&month===now.getMonth()&&d===now.getDate();html+=`<button class="day ${d===selected?'selected':''}" data-day="${d}"><span class="daynum ${today?'todaynum':''} ${isHolidayDate(new Date(year,month,d))?'holiday':new Date(year,month,d).getDay()===6?'saturday':''}">${d}</span><span class="shift ${s.mode==='paid'?'planned':s.mode==='unset'?'unset':s.mode==='off'?'off':s.mode==='assigned'?'changed':''}">${items.map(x=>`<span>${esc(x)}</span>`).join('')}</span>${data.events.slice(0,room).map(e=>eventBar(e,key(year,month,d))).join('')}${assigned(key(year,month,d)).slice(0,Math.max(0,room-data.events.length)).map(t=>`<span class="task-mini">${esc(bullet(t)+' '+t.title)}</span>`).join('')}${data.events.length>room?`<span class="more">＋${data.events.length-room}件</span>`:''}</button>`} $('calendar').innerHTML=html;document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.day);render();openDayDetail()});$('selectedTitle').textContent=`${month+1}月${selected}日（${'日月火水木金土'[new Date(year,month,selected).getDay()]}）の予定`;const data=getDay(selected),s=data.shift;$('monthGoals').innerHTML=goalPanel('month:'+key(year,month,1).slice(0,7),'月間目標');bindLife($('monthGoals'));$('monthlyQuick').innerHTML=quickButtons();bindQuick();$('dayEntries').innerHTML=`<button class="entry" id="shiftEntry"><span><strong>${esc(lines(s)[0])}${s.mode==='paid'?' → 有給':s.mode==='assigned'?' → '+esc(s.duty):''}</strong><small>${s.mode==='paid'?'計画':s.mode==='off'?'公休':s.mode==='open'?'空番':esc(s.start)+' 〜 '+esc(s.end)}</small></span><span class="tag">勤務詳細 ›</span></button>`+data.events.map((e,i)=>`<button class="entry" data-event="${i}"><span><strong>${esc(e.title)}</strong><small>${esc(eventClock(e))}</small></span><span class="tag">詳細 ›</span></button>`).join('');$('shiftEntry').onclick=()=>openShift();document.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>openEvent(Number(b.dataset.event)));}
+function render(){if(view==='home'){renderHome();return}if(view==='diary'){renderDiary();return}if(view==='week'){renderWeekly();return}if(view==='todo'){renderTodos();return} $('rosterStatus').textContent=roster?.anchor?'輪番：設定済み（基準日 '+roster.anchor+'）':'輪番：未設定（設定すると自動表示）'; $('monthTitle').textContent=`${year}年 ${month+1}月`;const first=new Date(year,month,1).getDay(),days=new Date(year,month+1,0).getDate(),total=Math.ceil((first+days)/7)*7;let html='';for(let i=0;i<total;i++){const d=i-first+1;if(d<1||d>days){html+='<div class="day outside"></div>';continue}const data=getDay(d),s=data.shift,items=lines(s),room=Math.max(0,6-items.length);const today=year===now.getFullYear()&&month===now.getMonth()&&d===now.getDate();html+=`<button class="day ${d===selected?'selected':''}" data-day="${d}"><span class="daynum ${today?'todaynum':''} ${isHolidayDate(new Date(year,month,d))?'holiday':new Date(year,month,d).getDay()===6?'saturday':''}">${d}</span><span class="shift ${s.mode==='paid'?'planned':s.mode==='unset'?'unset':s.mode==='off'?'off':s.mode==='assigned'?'changed':''}">${items.map(x=>`<span>${esc(x)}</span>`).join('')}</span>${data.events.slice(0,room).map(e=>eventBar(e,key(year,month,d))).join('')}${assigned(key(year,month,d)).slice(0,Math.max(0,room-data.events.length)).map(t=>`<span class="task-mini">${esc(bullet(t)+' '+t.title)}</span>`).join('')}${data.events.length>room?`<span class="more">＋${data.events.length-room}件</span>`:''}</button>`} $('calendar').innerHTML=html;document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.day);render();openDayDetail()});$('selectedTitle').textContent=`${month+1}月${selected}日（${'日月火水木金土'[new Date(year,month,selected).getDay()]}）の予定`;const data=getDay(selected),s=data.shift;$('monthGoals').innerHTML=goalPanel('month:'+key(year,month,1).slice(0,7),'月間目標');bindLife($('monthGoals'));renderHabits();$('monthReview').innerHTML=monthlyReviewPanel();bindLife($('monthReview'));$('monthlyQuick').innerHTML=quickButtons();bindQuick();$('dayEntries').innerHTML=`<button class="entry" id="shiftEntry"><span><strong>${esc(lines(s)[0])}${s.mode==='paid'?' → 有給':s.mode==='assigned'?' → '+esc(s.duty):''}</strong><small>${s.mode==='paid'?'計画':s.mode==='off'?'公休':s.mode==='open'?'空番':esc(s.start)+' 〜 '+esc(s.end)}</small></span><span class="tag">勤務詳細 ›</span></button>`+data.events.map((e,i)=>`<button class="entry" data-event="${i}"><span><strong>${esc(e.title)}</strong><small>${esc(eventClock(e))}</small></span><span class="tag">詳細 ›</span></button>`).join('');$('shiftEntry').onclick=()=>openShift();document.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>openEvent(Number(b.dataset.event)));}
 function show(content){$('modal').innerHTML=`<div class="shade" id="shade"><div class="sheet" role="dialog" aria-modal="true">${content}</div></div>`;$('shade').onclick=e=>{if(e.target.id==='shade')close()};document.querySelectorAll('[data-close]').forEach(b=>b.onclick=close)}function close(){$('modal').innerHTML=''}function head(title){return `<div class="sheethead"><h3>${title}</h3><button class="close" data-close aria-label="閉じる">×</button></div>`}
 // 月間・週間から共通で開く日付詳細。表示モードは変更しない。
 function openDayDetail(){
@@ -297,7 +336,7 @@ function validRoster(r){
 function validStore(v){
   if(!v||typeof v!=='object'||Array.isArray(v))return false;
   const entries=Object.entries(v);if(entries.length>10000)return false;
-  return entries.every(([k,d])=>(k==='__life'?validLife(d):k==='__quickTemplates'?Array.isArray(d)&&d.length<=100&&d.every(x=>x&&typeof x.title==='string'&&x.title.length<=100&&/^#[0-9A-Fa-f]{6}$/.test(x.color)):/^\d{4}-\d{2}-\d{2}$/.test(k)&&d&&typeof d==='object'&&!Array.isArray(d)&&
+  return entries.every(([k,d])=>(k==='__habits'?validHabits(d):k==='__life'?validLife(d):k==='__quickTemplates'?Array.isArray(d)&&d.length<=100&&d.every(x=>x&&typeof x.title==='string'&&x.title.length<=100&&/^#[0-9A-Fa-f]{6}$/.test(x.color)):/^\d{4}-\d{2}-\d{2}$/.test(k)&&d&&typeof d==='object'&&!Array.isArray(d)&&
     (d.shift===undefined||(d.shift&&typeof d.shift==='object'&&['base','mode','duty','start','end'].every(n=>typeof d.shift[n]==='string'&&d.shift[n].length<=200)&&['midStart','midEnd'].every(n=>d.shift[n]===undefined||(typeof d.shift[n]==='string'&&d.shift[n].length<=200))))&&
     (d.events===undefined||(Array.isArray(d.events)&&d.events.length<=100&&d.events.every(e=>e&&typeof e==='object'&&['title','time','memo'].every(n=>typeof e[n]==='string'&&e[n].length<=10000))))));
 }
@@ -308,7 +347,7 @@ async function importPlanner(file){
     const payload=JSON.parse(await file.text());
     if(!payload||payload.format!=='my-planner-backup'||payload.version!==1||!validRoster(payload.roster)||!validStore(payload.store))throw Error('このアプリのバックアップ形式ではないか、内容が不正です。');
     const existing=Boolean(roster?.anchor)||Object.keys(store).length>0;
-    const question='バックアップを読み込みますか？\n\n輪番設定：'+(payload.roster?.anchor?'あり':'なし')+'\n予定を保存した日数：'+Object.keys(payload.store).length+'日'+(existing?'\n\n【注意】この端末の現在の輪番設定・予定はすべて上書きされます。必要なら先に「書き出す」でバックアップしてください。':'');
+    const question='バックアップを読み込みますか？\n\n輪番設定：'+(payload.roster?.anchor?'あり':'なし')+'\n予定・勤務を保存した日数：'+Object.keys(payload.store).filter(k=>!k.startsWith('__')).length+'日'+(existing?'\n\n【注意】この端末の輪番・予定・ToDo・日記・目標・ハビットなどはバックアップの内容に置き換わります。同期中はクラウド・他端末にも反映されます。必要なら先に「書き出す」でバックアップしてください。':'');
     if(!confirm(question))return;
     const newRoster=JSON.stringify(payload.roster),newStore=JSON.stringify(payload.store);const importedWeekly=payload.weekly===undefined?weeklyNotes:payload.weekly;if(!validWeekly(importedWeekly))throw Error('週間データの形式が不正です。');
     // Keep the current in-memory state unchanged until both writes succeed.
@@ -318,7 +357,7 @@ async function importPlanner(file){
       if(oldStore===null)localStorage.removeItem('planner_demo_v1');else localStorage.setItem('planner_demo_v1',oldStore);
       if(oldWeekly===null)localStorage.removeItem(weeklyKey);else localStorage.setItem(weeklyKey,oldWeekly);throw e;
     }
-    roster=payload.roster;store=payload.store;weeklyNotes=importedWeekly;todos=Array.isArray(payload.todos)?payload.todos:[];saveTodos();queueCloudSave();render();alert('読み込みが完了しました！');
+    roster=payload.roster;store=payload.store;weeklyNotes=importedWeekly;todos=Array.isArray(payload.todos)?payload.todos:[];saveTodos();render();alert('読み込みが完了しました！');
   }catch(err){alert('読み込みに失敗しました：'+err.message)}
 }
 if(roster?.anchor&&Array.isArray(roster.days)&&roster.days.length===28){let changed=false;for(const kind of ['sat','holiday'])if(!Array.isArray(roster[kind])){roster[kind]=seededDays(kind);changed=true}if(changed)localStorage.setItem(rosterKey,JSON.stringify(roster))}
@@ -334,7 +373,7 @@ function rosterOff(dt){const oldY=year,oldM=month;year=dt.getFullYear();month=dt
 function workWeekOf(dt){const d=new Date(dt);d.setHours(12,0,0,0);for(let back=0;back<=18;back++){const start=plusDays(d,-back);if(rosterOff(plusDays(start,-1))&&rosterOff(plusDays(start,-2)))return start}return mondayOf(d)}
 function weeklyData(date){const oldY=year,oldM=month;year=date.getFullYear();month=date.getMonth();try{return getDay(date.getDate())}finally{year=oldY;month=oldM}}
 function weekRecord(k){return weeklyNotes[k]||{goals:[],memo:'',good:'',improve:'',next:''}}
-function setView(v){view=v;for(const [name,ids] of Object.entries({home:['homeArea'],diary:['diaryArea'],month:['monthlyArea','monthlyBottom'],week:['weeklyArea'],todo:['todoArea']})){for(const id of ids)$(id).hidden=v!==name;$(name+'View').classList.toggle('active',v===name)}for(const id of ['prev','next','todayBtn','monthTitle'])$(id).hidden=v!=='month';if(v==='week'){weekStart=workWeekOf(new Date());miniMonth=null}render()}
+function setView(v){if(v==='diary')diaryDate=isoLocal(new Date());view=v;for(const [name,ids] of Object.entries({home:['homeArea'],diary:['diaryArea'],month:['monthlyArea','monthlyBottom'],week:['weeklyArea'],todo:['todoArea']})){for(const id of ids)$(id).hidden=v!==name;$(name+'View').classList.toggle('active',v===name)}for(const id of ['prev','next','todayBtn','monthTitle'])$(id).hidden=v!=='month';if(v==='week'){weekStart=workWeekOf(new Date());miniMonth=null}render()}
 function weeklyMiniCalendar(){
  const shown=miniMonth||weekStart,y=shown.getFullYear(),m=shown.getMonth(),first=new Date(y,m,1).getDay(),count=new Date(y,m+1,0).getDate();
  const start=isoLocal(weekStart),end=isoLocal(plusDays(weekStart,6)),today=isoLocal(new Date());
@@ -349,77 +388,9 @@ function weeklyMiniCalendar(){
  return `<div class="weekly-panel"><div class="weekly-panel-title">▦ カレンダー</div><div class="weekly-content"><div class="weekly-mini-head"><button id="miniPrev" aria-label="前月">‹</button><span>${y}年${m+1}月</span><button id="miniNext" aria-label="次月">›</button></div><div class="weekly-mini-grid">${cells}</div><p class="weekly-hint">日付をタップするとその週へ移動</p></div></div>`;
 }
 function renderWeekly(){if(!weekStart)weekStart=workWeekOf(new Date(year,month,selected));const end=plusDays(weekStart,6),wk=isoLocal(weekStart),rec=weekRecord(wk);$('rosterStatus').textContent=roster?.anchor?'輪番：設定済み（基準日 '+roster.anchor+'）':'輪番：未設定';const startDow='日月火水木金土'[weekStart.getDay()],endDow='日月火水木金土'[end.getDay()];const dateLabel=`${weekStart.getMonth()+1}/${weekStart.getDate()}（${startDow}）〜 ${end.getMonth()+1}/${end.getDate()}（${endDow}）`;let days='';for(let i=0;i<7;i++){const dt=plusDays(weekStart,i),info=weeklyData(dt),s=info.shift,events=info.events||[],label=s.mode==='paid'?'計画':s.mode==='off'?'公休':s.mode==='open'?'空番':s.duty||s.base||'未設定',time=(s.mode==='normal'||s.mode==='assigned')&&s.start&&s.end?`${s.start}〜${s.end}`:'';const ev=[...events.slice(0,3).map(e=>`<div style="color:${esc(e.color||'#17334b')}">${esc(e.title)}</div>`),...assigned(isoLocal(dt)).slice(0,5).map(t=>`<div class="${todoClass(t)}">${esc(bullet(t)+' '+t.title)}</div>`)].join('')||'—';days+=`<button class="weekly-day ${dt.getDay()===6?'weekly-sat':dt.getDay()===0?'weekly-sun':''}" data-weekday="${isoLocal(dt)}"><span class="weekly-date ${isHolidayDate(dt)?'holiday':dt.getDay()===6?'saturday':''}"><small>${'日月火水木金土'[dt.getDay()]}</small><strong>${dt.getDate()}</strong></span><span class="weekly-main"><span class="weekly-shift"><strong>${esc(label)}</strong><small>${esc(time)}</small></span><div class="weekly-events">${ev}</div></span><span class="weekly-arrow">›</span></button>`}
-$('weeklyArea').innerHTML=`<div class="weekly-dates"><button id="weekPrev">‹ 前週</button><div class="weekly-date-label">${weekStart.getFullYear()}年 ${dateLabel}</div><button id="weekNext">次週 ›</button></div><div class="weekly-layout"><div class="weekly-panel"><div class="weekly-panel-title">今週の勤務・予定</div>${days}${goalPanel('week:'+wk,'週間目標（7分野）')}${reviewPanel(wk)}</div><div class="weekly-side">${weeklyMiniCalendar()}<div class="weekly-panel"><div class="weekly-panel-title">✓ 今週のタスク</div><div class="weekly-content">${weekTasks(wk).filter(t=>t.deadlineType!=='month').map(t=>`<div class="task-row"><span>${bullet(t)}</span><button class="secondary ${todoClass(t)}" data-week-task="${esc(t.id)}" style="flex:1;text-align:left">${esc(t.title)}</button></div>`).join('')||'<p class="empty">週のタスクはありません。</p>'}<div class="weekly-panel-title" style="margin-top:12px">月のタスク</div>${weekTasks(wk).filter(t=>t.deadlineType==='month').map(t=>`<div class="task-row"><span>${bullet(t)}</span><button class="secondary ${todoClass(t)}" data-week-task="${esc(t.id)}" style="flex:1;text-align:left">${esc(t.title)}</button></div>`).join('')||'<p class="empty">月のタスクはありません。</p>'}</div></div><div class="weekly-panel"><div class="weekly-panel-title">◎ 今週の目標</div><div class="weekly-content" id="goalArea">${rec.goals.map((g,i)=>`<label class="weekly-goal"><input type="checkbox" data-goal-check="${i}" ${g.done?'checked':''}><span style="${g.done?'text-decoration:line-through;color:#8190a2':''}">${esc(g.text)}</span><button type="button" class="weekly-goal-remove" data-goal-remove="${i}" aria-label="目標を削除">×</button></label>`).join('')||'<p class="weekly-hint">目標を追加してみよう</p>'}<button class="weekly-add" id="goalAdd">＋ 目標を追加</button></div></div><div class="weekly-panel"><div class="weekly-panel-title">過去の振り返り・自由メモ</div><div class="weekly-content"><label class="weekly-field">できたこと<textarea data-week-field="good">${esc(rec.good)}</textarea></label><label class="weekly-field">改善したいこと<textarea data-week-field="improve">${esc(rec.improve)}</textarea></label><label class="weekly-field">来週に向けて<textarea data-week-field="next">${esc(rec.next)}</textarea></label><button class="weekly-save" id="weekSave">メモ・振り返りを保存</button><p class="weekly-hint">勤務と予定は月間と共通。日付をタップすると共通の詳細画面が開きます。</p></div></div></div></div>`;
-bindLife($('weeklyArea'));document.querySelectorAll('[data-week-task]').forEach(b=>b.onclick=()=>taskEditor(b.dataset.weekTask));document.querySelectorAll('[data-mini-date]').forEach(b=>b.onclick=()=>{weekStart=workWeekOf(dateObj(b.dataset.miniDate));renderWeekly()});$('miniPrev').onclick=()=>{const d=miniMonth||weekStart;miniMonth=new Date(d.getFullYear(),d.getMonth()-1,1,12);renderWeekly()};$('miniNext').onclick=()=>{const d=miniMonth||weekStart;miniMonth=new Date(d.getFullYear(),d.getMonth()+1,1,12);renderWeekly()};$('weekPrev').onclick=()=>{weekStart=workWeekOf(plusDays(weekStart,-1));renderWeekly()};$('weekNext').onclick=()=>{weekStart=workWeekOf(plusDays(weekStart,8));renderWeekly()};document.querySelectorAll('[data-weekday]').forEach(b=>b.onclick=()=>{const dt=dateObj(b.dataset.weekday);year=dt.getFullYear();month=dt.getMonth();selected=dt.getDate();openDayDetail()});document.querySelectorAll('[data-goal-check]').forEach(b=>b.onchange=()=>{const r=weeklyNotes[wk]||structuredWeek(rec);r.goals[Number(b.dataset.goalCheck)].done=b.checked;weeklyNotes[wk]=r;saveWeekly();renderWeekly()});document.querySelectorAll('[data-goal-remove]').forEach(b=>b.onclick=e=>{e.preventDefault();const r=weeklyNotes[wk]||structuredWeek(rec);r.goals.splice(Number(b.dataset.goalRemove),1);weeklyNotes[wk]=r;saveWeekly();renderWeekly()});$('goalAdd').onclick=()=>{const t=prompt('今週の目標を入力してください');if(!t?.trim())return;const r=weeklyNotes[wk]||structuredWeek(rec);r.goals.push({text:t.trim().slice(0,300),done:false});weeklyNotes[wk]=r;saveWeekly();renderWeekly()};$('weekSave').onclick=()=>{const r=weeklyNotes[wk]||structuredWeek(rec);document.querySelectorAll('[data-week-field]').forEach(el=>r[el.dataset.weekField]=el.value);weeklyNotes[wk]=r;saveWeekly();alert('今週のメモと振り返りを保存しました！')};document.querySelectorAll('[data-week-field]').forEach(el=>el.onchange=()=>{const r=weeklyNotes[wk]||structuredWeek(rec);r[el.dataset.weekField]=el.value;weeklyNotes[wk]=r;saveWeekly()})}
+$('weeklyArea').innerHTML=`<div class="weekly-dates"><button id="weekPrev">‹ 前週</button><div class="weekly-date-label">${weekStart.getFullYear()}年 ${dateLabel}</div><button id="weekNext">次週 ›</button></div><div class="weekly-layout"><div class="weekly-panel"><div class="weekly-panel-title">今週の勤務・予定</div>${days}${goalPanel('week:'+wk,'週間目標（7分野）')}</div><div class="weekly-side">${weeklyMiniCalendar()}<div class="weekly-panel"><div class="weekly-panel-title">✓ 今週のタスク</div><div class="weekly-content">${weekTasks(wk).filter(t=>t.deadlineType!=='month').map(t=>`<div class="task-row"><span>${bullet(t)}</span><button class="secondary ${todoClass(t)}" data-week-task="${esc(t.id)}" style="flex:1;text-align:left">${esc(t.title)}</button></div>`).join('')||'<p class="empty">週のタスクはありません。</p>'}<div class="weekly-panel-title" style="margin-top:12px">月のタスク</div>${weekTasks(wk).filter(t=>t.deadlineType==='month').map(t=>`<div class="task-row"><span>${bullet(t)}</span><button class="secondary ${todoClass(t)}" data-week-task="${esc(t.id)}" style="flex:1;text-align:left">${esc(t.title)}</button></div>`).join('')||'<p class="empty">月のタスクはありません。</p>'}</div></div><div class="weekly-panel"><div class="weekly-panel-title">◎ 今週の目標</div><div class="weekly-content" id="goalArea">${rec.goals.map((g,i)=>`<label class="weekly-goal"><input type="checkbox" data-goal-check="${i}" ${g.done?'checked':''}><span style="${g.done?'text-decoration:line-through;color:#8190a2':''}">${esc(g.text)}</span><button type="button" class="weekly-goal-remove" data-goal-remove="${i}" aria-label="目標を削除">×</button></label>`).join('')||'<p class="weekly-hint">目標を追加してみよう</p>'}<button class="weekly-add" id="goalAdd">＋ 目標を追加</button></div></div>${reviewPanel(wk)}</div></div>`;
+bindLife($('weeklyArea'));document.querySelectorAll('[data-week-task]').forEach(b=>b.onclick=()=>taskEditor(b.dataset.weekTask));document.querySelectorAll('[data-mini-date]').forEach(b=>b.onclick=()=>{weekStart=workWeekOf(dateObj(b.dataset.miniDate));renderWeekly()});$('miniPrev').onclick=()=>{const d=miniMonth||weekStart;miniMonth=new Date(d.getFullYear(),d.getMonth()-1,1,12);renderWeekly()};$('miniNext').onclick=()=>{const d=miniMonth||weekStart;miniMonth=new Date(d.getFullYear(),d.getMonth()+1,1,12);renderWeekly()};$('weekPrev').onclick=()=>{weekStart=workWeekOf(plusDays(weekStart,-1));renderWeekly()};$('weekNext').onclick=()=>{weekStart=workWeekOf(plusDays(weekStart,8));renderWeekly()};document.querySelectorAll('[data-weekday]').forEach(b=>b.onclick=()=>{const dt=dateObj(b.dataset.weekday);year=dt.getFullYear();month=dt.getMonth();selected=dt.getDate();openDayDetail()});document.querySelectorAll('[data-goal-check]').forEach(b=>b.onchange=()=>{const r=weeklyNotes[wk]||structuredWeek(rec);r.goals[Number(b.dataset.goalCheck)].done=b.checked;weeklyNotes[wk]=r;saveWeekly();renderWeekly()});document.querySelectorAll('[data-goal-remove]').forEach(b=>b.onclick=e=>{e.preventDefault();const r=weeklyNotes[wk]||structuredWeek(rec);r.goals.splice(Number(b.dataset.goalRemove),1);weeklyNotes[wk]=r;saveWeekly();renderWeekly()});$('goalAdd').onclick=()=>{const t=prompt('今週の目標を入力してください');if(!t?.trim())return;const r=weeklyNotes[wk]||structuredWeek(rec);r.goals.push({text:t.trim().slice(0,300),done:false});weeklyNotes[wk]=r;saveWeekly();renderWeekly()};}
 function structuredWeek(r){return {goals:r.goals.map(g=>({...g})),memo:r.memo,good:r.good,improve:r.improve,next:r.next}}
-
-// Cloud sync: never upload local data until the user explicitly chooses initial source.
-const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
-let cloudUser=null,cloudReady=false,cloudRevision=0,cloudUnsub=null,cloudTimer=null,cloudWriting=false,cloudDirty=false,applyingRemote=false;
-const cloudStatus=$('cloudStatus'),cloudLock=$('cloudLock');
-function statusCloud(t){cloudStatus.textContent=t}
-function cloudPayload(){return {roster:roster??null,store:structuredClone(store),weekly:structuredClone(weeklyNotes),todos:structuredClone(todos)}}
-function hasLocal(){return Boolean(roster?.anchor)||Object.keys(store).length>0||Object.keys(weeklyNotes).length>0||todos.length>0}
-function applyCloud(data){
- if(!validRoster(data.roster)||!validStore(data.store)||!validWeekly(data.weekly))throw Error('クラウドのデータ形式が不正です');
- applyingRemote=true;
- try{roster=data.roster;store=data.store;weeklyNotes=data.weekly;todos=Array.isArray(data.todos)?data.todos:[];localStorage.setItem(todoKey,JSON.stringify(todos));
- localStorage.setItem(rosterKey,JSON.stringify(roster));localStorage.setItem('planner_demo_v1',JSON.stringify(store));localStorage.setItem(weeklyKey,JSON.stringify(weeklyNotes));render();}
- finally{applyingRemote=false}
-}
-function queueCloudSave(){if(applyingRemote||!cloudReady||!cloudUser)return;cloudDirty=true;statusCloud('☁️ 同期待ち…');clearTimeout(cloudTimer);cloudTimer=setTimeout(flushCloud,650)}
-async function flushCloud(){
- if(!cloudReady||!cloudUser||cloudWriting||!cloudDirty)return;
- cloudWriting=true;cloudDirty=false;const payload=cloudPayload(),user=cloudUser,baseRevision=cloudRevision;
- try{
-  const result=await runTransaction(db,async tx=>{
-   const ref=doc(db,'planners',user.uid),snap=await tx.get(ref),remoteRevision=snap.exists()?snap.data().revision||0:0;
-   if(remoteRevision!==baseRevision)throw Error('別の端末で更新されています。再読み込みして内容を確認してください。');
-   tx.set(ref,{...payload,revision:remoteRevision+1,updatedAt:new Date().toISOString()});return remoteRevision+1;
-  });
-  cloudRevision=result;statusCloud('☁️ 同期済み');
- }catch(e){cloudDirty=true;cloudReady=false;statusCloud('⚠️ 同期停止（端末に保存済み）');alert('クラウド同期に失敗しました。端末内のデータは残っています。\n'+e.message+'\n「データを書き出す」でバックアップしてください。');}
- finally{cloudWriting=false;if(cloudDirty&&cloudReady)queueCloudSave()}
-}
-async function beginCloud(user){
- cloudUser=user;cloudReady=false;cloudDirty=false;clearTimeout(cloudTimer);
- if(cloudUnsub){cloudUnsub();cloudUnsub=null}
- statusCloud('☁️ データを確認中…');
- const ref=doc(db,'planners',user.uid);
- try{
-  const snap=await getDoc(ref);const remote=snap.exists()?snap.data():null;
-  cloudRevision=remote?.revision||0;
-  if(remote){
-   // Remote is authoritative at login; no local writes before loading.
-   applyCloud(remote);
-  }else if(hasLocal()){
-   const upload=confirm('クラウドは空です。\n\nこの端末の輪番・予定・週間メモを最初のデータとしてアップロードしますか？\n\n※先に「データを書き出す」でJSONバックアップを保存しておくのがおすすめです。\nOK：アップロード / キャンセル：同期せず停止');
-   if(!upload){statusCloud('⚠️ 同期停止（端末データを保護）');return}
-   cloudReady=true;queueCloudSave();
-  }else {cloudReady=true;queueCloudSave()}
-  cloudReady=true;
-  cloudUnsub=onSnapshot(ref,snapshot=>{
-   if(!snapshot.exists()||snapshot.metadata.hasPendingWrites)return;
-   const data=snapshot.data(),rev=data.revision||0;
-   if(rev<=cloudRevision)return;
-   if(cloudDirty||cloudWriting){cloudReady=false;statusCloud('⚠️ 他端末との競合：同期停止');alert('別の端末で変更がありました。データ保護のため同期を停止しました。JSONを書き出してから再読み込みしてください。');return}
-   try{applyCloud(data);cloudRevision=rev;statusCloud('☁️ 同期済み')}catch(e){cloudReady=false;statusCloud('⚠️ 同期エラー');alert(e.message)}
-  },e=>{cloudReady=false;statusCloud('⚠️ 接続エラー：'+e.message)});
-  if(!cloudDirty)statusCloud('☁️ 同期済み');
- }catch(e){statusCloud('⚠️ 接続できません：'+e.message);alert('Firebase接続エラー：'+e.message)}
-}
-async function login(){
- try{await signInWithPopup(auth,new GoogleAuthProvider())}
- catch(e){if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment'){await signInWithRedirect(auth,new GoogleAuthProvider());return}alert('ログインできません：'+e.message)}
-}
-$('cloudLogin').onclick=login;$('lockLogin').onclick=login;
-$('cloudLogout').onclick=async()=>{if(cloudDirty){alert('同期されていない変更があります。先にJSONバックアップを保存してください。');return}await signOut(auth)};
-getRedirectResult(auth).catch(e=>{statusCloud('⚠️ ログインエラー');$('lockMessage').textContent=e.message});
-onAuthStateChanged(auth,user=>{
- if(!user){cloudUser=null;cloudReady=false;clearTimeout(cloudTimer);if(cloudUnsub){cloudUnsub();cloudUnsub=null}cloudLock.hidden=false;document.body.classList.add('locked');$('cloudLogin').hidden=false;$('cloudLogout').hidden=true;statusCloud('🔒 ログイン待ち');return}
- cloudLock.hidden=true;document.body.classList.remove('locked');$('cloudLogin').hidden=true;$('cloudLogout').hidden=false;beginCloud(user)
-});
-
 
 const categories=['健康','知識・教養','心・精神・習慣','社会・仕事','プライベート・チャレンジ','家庭・環境','経済・金・物'];
 function validLife(v){return v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).length<=10000&&Object.values(v).every(x=>typeof x==='string'&&x.length<=10000)}
@@ -427,9 +398,152 @@ function life(){return store.__life||{}}
 function lifeField(k,label,rows=2){return `<label class="weekly-field">${esc(label)}<textarea rows="${rows}" maxlength="10000" data-life="${esc(k)}">${esc(life()[k]||'')}</textarea></label>`}
 function goalPanel(k,title){return `<div class="weekly-panel life-panel"><div class="weekly-panel-title">${esc(title)}</div><div class="weekly-content">${categories.map((c,i)=>lifeField(k+':'+i,c,2)).join('')}</div></div>`}
 function bindLife(root){root.querySelectorAll('[data-life]').forEach(el=>el.onchange=()=>{store.__life??={};store.__life[el.dataset.life]=el.value;save();if(el.dataset.life.startsWith('score:')){const total=root.querySelector('[data-score-total]');if(total){const values=[...root.querySelectorAll('[data-life^="score:"]')].map(x=>x.value);total.textContent=values.every(Boolean)?values.reduce((a,b)=>a+Number(b),0)+' / 35':'未評価あり'}}})}
+/* Monthly habits. Each month's rows have stable IDs and independent daily records.
+   A new month inherits the nearest earlier month's item list, not its checks. */
+const habitDefaults=[
+ ['hangul','ハングル能力検定４級','daily'],['travel','旅行','daily'],
+ ['reading','読書','daily'],['diary','3行日記','daily'],['stocks','株','daily'],
+ ['words','単語','daily'],['clean','掃除・整理','daily'],['planner','手帳','daily'],
+ ['idioms','四字熟語','daily'],['goals','目標確認','daily'],
+ ['exercise','運動','flex'],['dry','休肝日','flex']
+];
+const monthKey=()=>key(year,month,1).slice(0,7);
+const plainRecord=o=>o&&typeof o==='object'&&!Array.isArray(o);
+function validHabits(h){
+ if(!plainRecord(h)||!plainRecord(h.months)||!plainRecord(h.books))return false;
+ return Object.entries(h.months).every(([m,rec])=>/^\d{4}-(0[1-9]|1[0-2])$/.test(m)&&plainRecord(rec)&&Array.isArray(rec.rows)&&rec.rows.length<=100&&new Set(rec.rows.map(r=>r?.id)).size===rec.rows.length&&rec.rows.every(r=>plainRecord(r)&&typeof r.id==='string'&&/^[\w-]{1,80}$/.test(r.id)&&typeof r.name==='string'&&r.name.trim().length>0&&r.name.length<=100&&['daily','flex'].includes(r.type)&&plainRecord(r.days)&&Object.entries(r.days).every(([d,v])=>/^([1-9]|[12][0-9]|3[01])$/.test(d)&&(v===1||v===2))))&&
+ Object.entries(h.books).every(([wk,title])=>/^\d{4}-\d{2}-\d{2}$/.test(wk)&&typeof title==='string'&&title.length<=300);
+}
+function habitData(){return store.__habits||{months:{},books:{}}}
+function habitMonth(m){
+ const data=habitData();
+ if(data.months[m])return data.months[m];
+ const prior=Object.keys(data.months).filter(k=>k<m).sort().pop();
+ const rows=prior?data.months[prior].rows.map(r=>({id:r.id,name:r.name,type:r.type,days:{}})):habitDefaults.map(([id,name,type])=>({id,name,type,days:{}}));
+ return {rows};
+}
+function editHabitMonth(m){
+ const rec=habitMonth(m);
+ store.__habits??={months:{},books:{}};
+ store.__habits.months[m]=rec;
+ return rec;
+}
+function habitRate(row,count){
+ let checked=0,targets=row.type==='daily'?count:0;
+ for(let d=1;d<=count;d++){if(row.days[d]===2)checked++;if(row.type==='flex'&&[1,2].includes(row.days[d]))targets++}
+ return {checked,targets,pct:targets?Math.round(1000*checked/targets)/10:null};
+}
+function rateHtml(row,count){
+ const r=habitRate(row,count);
+ return (r.pct===null?'—':r.pct+'%')+'<small>'+r.checked+'/'+r.targets+'</small>';
+}
+function habitWeekGroups(dates){
+ const groups=[];
+ for(const dt of dates){
+  const wk=isoLocal(workWeekOf(dt));
+  const g=groups[groups.length-1];
+  if(g&&g.wk===wk)g.dates.push(dt);else groups.push({wk,dates:[dt]});
+ }
+ return groups;
+}
+let editHabitTargets=false,lastHabitMonth='';
+function renderHabits(){
+ const root=$('monthHabits'),m=monthKey(),count=new Date(year,month+1,0).getDate(),rows=habitMonth(m).rows;
+ const prior=root.querySelector('.habit-scroll'), offset=lastHabitMonth===m&&prior?prior.scrollLeft:0;
+ if(lastHabitMonth!==m)editHabitTargets=false;
+ lastHabitMonth=m;
+ const dates=Array.from({length:count},(_,i)=>new Date(year,month,i+1,12));
+ const groups=habitWeekGroups(dates);
+ const off=dates.map(dt=>rosterOff(dt));
+ const todayKey=isoLocal(new Date());
+ const headCells=dates.map((dt,i)=>{const cl=off[i]?' habit-off':'',cur=isoLocal(dt)===todayKey?' habit-current':'';return '<th scope="col" class="habit-date'+cl+cur+'" title="'+esc(isoLocal(dt)+(off[i]?' 公休':''))+'">'+(i+1)+'<span class="'+(isHolidayDate(dt)?'holiday':dt.getDay()===6?'saturday':'')+'">'+ '日月火水木金土'[dt.getDay()]+'</span></th>'}).join('');
+ const books=habitData().books;
+ const bookRow='<tr><th scope="row" class="habit-name">読書<br><small>今週の本</small></th>'+groups.map(g=>{
+   const first=g.dates[0],last=g.dates[g.dates.length-1],label=(books[g.wk]||'＋ 本を登録');
+   return '<td class="habit-book-cell" colspan="'+g.dates.length+'"><button type="button" class="habit-book" data-habit-book="'+g.wk+'" title="'+esc(first.getMonth()+1+'/'+first.getDate()+'〜'+(last.getMonth()+1)+'/'+last.getDate()+' '+label)+'">'+esc(label)+'</button></td>';
+ }).join('')+'<td class="habit-rate">—</td></tr>';
+ const body=rows.map(row=>{
+  const cells=dates.map((dt,i)=>{
+   const day=i+1,state=row.days[day]||0,desc=row.name+' '+(dt.getMonth()+1)+'月'+day+'日',attr=' data-habit-id="'+esc(row.id)+'" data-habit-day="'+day+'" aria-label="'+esc(desc)+'"';
+   let control;
+   if(row.type==='flex'&&(editHabitTargets||!state)){
+    const active=!!state;
+    control='<button type="button" class="habit-state '+(state===2?'done':'')+'" data-habit-target'+attr+' title="'+esc(active?'対象日から外す':'対象日にする')+'">'+(active?'<span class="habit-box">'+(state===2?'✓':'')+'</span>':'＋')+'</button>';
+   }else{
+    control='<input type="checkbox"'+attr+' data-habit-check '+(state===2?'checked':'')+'>';
+   }
+   return '<td class="'+(off[i]?'habit-off':'')+'">'+control+'</td>';
+  }).join('');
+  const rate='<td class="habit-rate" data-habit-rate="'+esc(row.id)+'">'+rateHtml(row,count)+'</td>';
+  return '<tr><th scope="row" class="habit-name">'+esc(row.name)+(row.type==='flex'?'<br><small>選択日</small>':'')+'</th>'+cells+rate+'</tr>';
+ }).join('');
+ root.innerHTML='<section class="weekly-panel habit-panel"><div class="weekly-panel-title">ハビットチェック表　'+year+'年'+(month+1)+'月</div><div class="habit-tools"><p class="note">横にスクロールできます。<span style="background:#fff0d8;padding:2px 5px">公休</span>は輪番から自動表示。</p><button type="button" class="weekly-add" id="habitManage">項目の追加・削除</button>'+(monthKey()===todayKey.slice(0,7)?'<button type="button" class="weekly-add" id="habitToday">今日の列へ</button>':'')+'<button type="button" class="weekly-add" id="habitTargetMode" aria-pressed="'+editHabitTargets+'">'+(editHabitTargets?'対象日編集を終了':'対象日を編集')+'</button></div><div class="habit-scroll"><table class="habit-table" style="--habit-cols:'+count+'"><colgroup><col class="habit-col-name">'+dates.map(()=>'<col class="habit-col-day">').join('')+'<col class="habit-col-rate"></colgroup><thead><tr><th scope="col" class="habit-name">項目</th>'+headCells+'<th scope="col" class="habit-rate">達成率</th></tr></thead><tbody>'+bookRow+body+'</tbody></table></div><p class="note habit-caption">'+(editHabitTargets?'対象日編集中：選択日タイプの ＋／チェック欄をタップして対象日を追加・解除します。':'毎日：全日数に対する達成率。選択日（運動・休肝日など）：＋でチェック欄を作り、実施した日にチェック。達成率は選んだ日数に対して計算します。')+'</p></section>';
+ const scroll=root.querySelector('.habit-scroll');scroll.scrollLeft=offset;
+ root.querySelectorAll('[data-habit-check]').forEach(el=>el.onchange=()=>{
+   const r=editHabitMonth(m).rows.find(x=>x.id===el.dataset.habitId),d=el.dataset.habitDay;
+   if(!r)return;
+   if(el.checked)r.days[d]=2;else if(r.type==='flex')r.days[d]=1;else delete r.days[d];
+   save();root.querySelector('[data-habit-rate="'+r.id+'"]').innerHTML=rateHtml(r,count);
+ });
+ root.querySelectorAll('[data-habit-target]').forEach(el=>el.onclick=()=>{
+   const r=editHabitMonth(m).rows.find(x=>x.id===el.dataset.habitId),d=el.dataset.habitDay;
+   if(!r)return;
+   if(r.days[d]){if(r.days[d]===2&&!confirm('この日の達成チェックも解除しますか？'))return;delete r.days[d]}
+   else r.days[d]=1;
+   save();renderHabits();
+ });
+ root.querySelectorAll('[data-habit-book]').forEach(el=>el.onclick=()=>editHabitBook(el.dataset.habitBook));
+ $('habitManage').onclick=()=>manageHabits(m);
+ $('habitTargetMode').onclick=()=>{editHabitTargets=!editHabitTargets;renderHabits()};
+ if($('habitToday'))$('habitToday').onclick=()=>{
+   const target=root.querySelector('.habit-current'),name=root.querySelector('.habit-name');
+   if(target)scroll.scrollLeft=Math.max(0,target.offsetLeft-name.offsetWidth-40);
+ };
+}
+function editHabitBook(wk){
+ const dt=dateObj(wk);
+ let end=dt;for(let i=1;i<=10;i++){const next=plusDays(dt,i);if(isoLocal(workWeekOf(next))!==wk)break;end=next}
+ show(head('今週の本')+'<p class="note">'+esc(isoLocal(dt)+' 〜 '+isoLocal(end))+'</p><form id="habitBookForm"><label class="field">本のタイトル<input name="title" maxlength="300" value="'+esc(habitData().books[wk]||'')+'" placeholder="本のタイトルを入力"></label><div class="actions"><button class="primary" type="submit">保存</button><button class="secondary" type="button" data-close>キャンセル</button></div></form>');
+ $('habitBookForm').onsubmit=e=>{
+  e.preventDefault();
+  const title=String(new FormData(e.target).get('title')||'').trim();
+  store.__habits??={months:{},books:{}};
+  if(title)store.__habits.books[wk]=title;else delete store.__habits.books[wk];
+  save();close();renderHabits();
+ };
+}
+function manageHabits(m){
+ const rec=habitMonth(m);
+ show(head('ハビット項目の編集')+'<p class="note">'+esc(m)+' の項目を編集します。まだ記録のない翌月以降はこの項目を引き継ぎます。</p><div>'+rec.rows.map(r=>'<div class="habit-manage-row"><strong>'+esc(r.name)+'</strong><small>'+(r.type==='flex'?'選択日':'毎日')+'</small><button class="secondary" type="button" data-habit-rename="'+esc(r.id)+'">編集</button><button class="secondary danger" type="button" data-habit-delete="'+esc(r.id)+'">削除</button></div>').join('')+'</div><form id="habitAddForm"><label class="field">追加する項目<input name="name" maxlength="100" required placeholder="例：韓国語の勉強"></label><label class="field">チェックの種類<select name="type"><option value="daily">毎日</option><option value="flex">選択日だけ</option></select></label><button class="primary" type="submit">＋ 項目を追加</button></form><div class="actions"><button class="secondary" data-close>閉じる</button></div>');
+ $('habitAddForm').onsubmit=e=>{
+  e.preventDefault();const f=new FormData(e.target),name=String(f.get('name')).trim(),type=f.get('type');
+  if(!name)return;
+  if(rec.rows.length>=100){alert('1か月に登録できる項目は100件までです。');return}
+  const target=editHabitMonth(m);target.rows.push({id:'h-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,9),name,type,days:{}});
+  save();renderHabits();manageHabits(m);
+ };
+ $('modal').querySelectorAll('[data-habit-delete]').forEach(b=>b.onclick=()=>{
+  const r=rec.rows.find(x=>x.id===b.dataset.habitDelete);
+  if(!r||!confirm('「'+r.name+'」をこの月から削除しますか？この月のチェック記録も削除されます。'))return;
+  const target=editHabitMonth(m);target.rows=target.rows.filter(x=>x.id!==r.id);
+  save();renderHabits();manageHabits(m);
+ });
+ $('modal').querySelectorAll('[data-habit-rename]').forEach(b=>b.onclick=()=>{
+  const r=rec.rows.find(x=>x.id===b.dataset.habitRename);if(!r)return;
+  const name=prompt('項目名を編集',r.name);
+  if(!name?.trim())return;
+  editHabitMonth(m).rows.find(x=>x.id===r.id).name=name.trim().slice(0,100);
+  save();renderHabits();manageHabits(m);
+ });
+}
+function monthlyReviewPanel(){
+ const k='month-review:'+monthKey();
+ return '<div class="weekly-panel life-panel"><div class="weekly-panel-title">今月の振り返り</div><div class="weekly-content">'+lifeField(k+':good','よかったところ',3)+lifeField(k+':improve','よくなかったところ',3)+lifeField(k+':next','来月に向けて',3)+'</div></div>';
+}
+
 let homeYear=new Date().getFullYear(),diaryDate=isoLocal(new Date());
 function renderHome(){ $('homeArea').innerHTML=`<h2>ミッションステートメント</h2>${lifeField('mission','人生の指針',6)}<div class="section-title"><button class="secondary" id="yearPrev">‹</button><h2>${homeYear}年</h2><button class="secondary" id="yearNext">›</button></div>${goalPanel('year:'+homeYear,'年間目標')}`;bindLife($('homeArea'));$('yearPrev').onclick=()=>{homeYear--;renderHome()};$('yearNext').onclick=()=>{homeYear++;renderHome()}}
-function renderDiary(){ $('diaryArea').innerHTML=`<div class="section-title"><h2>日記</h2><input id="diaryDate" type="date" value="${esc(diaryDate)}"></div><div class="life-panel"><h3>3行日記</h3>${[1,2,3].map(i=>lifeField('diary:'+diaryDate+':line'+i,i+'行目',2)).join('')}<h3>よかったこと3つ</h3>${[1,2,3].map(i=>lifeField('diary:'+diaryDate+':good'+i,i+'つ目',2)).join('')}</div>`;bindLife($('diaryArea'));$('diaryDate').onchange=e=>{if(e.target.value){diaryDate=e.target.value;renderDiary()}}}
+function renderDiary(){ $('diaryArea').innerHTML=`<div class="section-title"><h2>日記</h2></div><div class="diary-nav"><button class="iconbtn" id="diaryPrev" aria-label="前の日">‹</button><input id="diaryDate" type="date" aria-label="日記の日付" value="${esc(diaryDate)}"><button class="iconbtn" id="diaryNext" aria-label="次の日">›</button><button class="today" id="diaryToday">今日</button></div><div class="life-panel">${['今日の出来事','感じたこと・気づいたこと','明日に生かすこと'].map((label,i)=>lifeField('diary:'+diaryDate+':line'+(i+1),label,2)).join('')}<h3>よかったこと3つ</h3>${[1,2,3].map(i=>lifeField('diary:'+diaryDate+':good'+i,i+'つ目',2)).join('')}</div>`;bindLife($('diaryArea'));$('diaryDate').onchange=e=>{if(e.target.value){diaryDate=e.target.value;renderDiary()}};$('diaryPrev').onclick=()=>{diaryDate=isoLocal(plusDays(dateObj(diaryDate),-1));renderDiary()};$('diaryNext').onclick=()=>{diaryDate=isoLocal(plusDays(dateObj(diaryDate),1));renderDiary()};$('diaryToday').onclick=()=>{diaryDate=isoLocal(new Date());renderDiary()}}
 function reviewPanel(wk){const vals=categories.map((_,i)=>life()['score:'+wk+':'+i]||'');return `<div class="weekly-panel life-panel"><div class="weekly-panel-title">週間自己評価（仮の7分野）</div><div class="weekly-content"><p class="note">1＝できなかった、3＝普通、5＝よくできた</p>${categories.map((c,i)=>`<label class="weekly-field">${esc(c)}<select data-life="score:${wk}:${i}"><option value="">未評価</option>${[1,2,3,4,5].map(n=>`<option ${vals[i]===String(n)?'selected':''}>${n}</option>`).join('')}</select></label>`).join('')}<strong>合計：<span data-score-total>${vals.every(Boolean)?vals.reduce((a,b)=>a+Number(b),0)+' / 35':'未評価あり'}</span></strong>${lifeField('review:'+wk,'振り返り・次週の改善',3)}</div></div>`}
 $('homeView').onclick=()=>setView('home');$('diaryView').onclick=()=>setView('diary');
 
@@ -439,4 +553,122 @@ $('exportData').onclick=exportPlanner;
 $('importData').onclick=()=>$('importFile').click();
 $('importFile').onchange=async e=>{const file=e.target.files?.[0];await importPlanner(file);e.target.value=''};
 $('add').onclick=()=>openEvent();$('rosterBtn').onclick=()=>openRoster();function move(n){month+=n;if(month<0){year--;month=11}if(month>11){year++;month=0}selected=1;render()}$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('todayBtn').onclick=()=>{year=now.getFullYear();month=now.getMonth();selected=now.getDate();render()};setView('home');
+/* Google login and Firestore sync restored. Keep the established user document
+   (planners/{uid}) and its data shape; __habits is carried in store. */
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
+const cloudStatus=$('cloudStatus'),cloudLock=$('cloudLock'),cloudRetry=$('cloudRetry');
+const syncMetaKey='planner_cloud_sync_meta_v14';
+const writerId=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+'-'+Math.random().toString(36).slice(2);
+let cloudUser=null,cloudReady=false,cloudRevision=0,cloudUnsub=null,cloudTimer=null,cloudWriting=false,cloudDirty=false,applyingRemote=false,cloudConnecting=false;
+function statusCloud(t,retry=false){cloudStatus.textContent=t;cloudRetry.hidden=!retry}
+function cloudPayload(){return {roster:roster??null,store:structuredClone(store),weekly:structuredClone(weeklyNotes),todos:structuredClone(todos)}}
+function normalizedPayload(data){return {roster:data.roster??null,store:data.store,weekly:data.weekly,todos:Array.isArray(data.todos)?data.todos:[]}}
+function canonical(v){if(Array.isArray(v))return '['+v.map(canonical).join(',')+']';if(v!==null&&typeof v==='object')return '{'+Object.keys(v).filter(k=>v[k]!==undefined).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}';return JSON.stringify(v)}
+function signature(v){const raw=canonical(v);let a=2166136261,b=5381;for(let i=0;i<raw.length;i++){const c=raw.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b,33)^c}return raw.length+'-'+(a>>>0).toString(16)+'-'+(b>>>0).toString(16)}
+function syncMeta(){try{return JSON.parse(localStorage.getItem(syncMetaKey)||'null')}catch(e){return null}}
+function rememberSync(uid,revision,payload){try{localStorage.setItem(syncMetaKey,JSON.stringify({uid,revision,sig:signature(payload)}))}catch(e){console.warn('同期記録を保存できませんでした。',e)}}
+function hasLocal(){return Boolean(roster?.anchor)||Object.keys(store).length>0||Object.keys(weeklyNotes).length>0||todos.length>0}
+function validateCloud(data){if(!validRoster(data.roster)||!validStore(data.store)||!validWeekly(data.weekly))throw Error('クラウドのデータ形式を確認できません。データは変更していません。')}
+function applyCloud(data){
+ validateCloud(data);const next=normalizedPayload(data);
+ applyingRemote=true;
+ try{
+  const values=[[rosterKey,next.roster],['planner_demo_v1',next.store],[weeklyKey,next.weekly],[todoKey,next.todos]];
+  const old=values.map(([k])=>[k,localStorage.getItem(k)]);
+  try{for(const [k,v] of values)localStorage.setItem(k,JSON.stringify(v))}
+  catch(e){for(const [k,v] of old){if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}throw e}
+  roster=next.roster;store=next.store;weeklyNotes=next.weekly;todos=next.todos;render();
+ }finally{applyingRemote=false}
+}
+function pauseCloud(message){cloudReady=false;clearTimeout(cloudTimer);if(cloudUnsub){cloudUnsub();cloudUnsub=null}statusCloud('⚠️ '+message+'（端末に保存済み）',true)}
+function queueCloudSave(){
+ if(applyingRemote)return;
+ cloudDirty=true;
+ if(!cloudReady||!cloudUser)return;
+ statusCloud('☁️ 同期待ち…');clearTimeout(cloudTimer);cloudTimer=setTimeout(flushCloud,650)
+}
+async function flushCloud(){
+ if(!cloudReady||!cloudUser||cloudWriting||!cloudDirty)return;
+ cloudWriting=true;cloudDirty=false;
+ const payload=cloudPayload(),user=cloudUser,baseRevision=cloudRevision;
+ try{
+  const rev=await runTransaction(db,async tx=>{
+   const ref=doc(db,'planners',user.uid),snap=await tx.get(ref),remoteRevision=snap.exists()?snap.data().revision||0:0;
+   if(remoteRevision!==baseRevision)throw Error('別の端末で変更されました。');
+   tx.set(ref,{...payload,revision:remoteRevision+1,writerId,updatedAt:new Date().toISOString()});
+   return remoteRevision+1;
+  });
+  if(cloudUser?.uid!==user.uid)return;
+  cloudRevision=Math.max(cloudRevision,rev);rememberSync(user.uid,rev,payload);
+  if(cloudReady&&!cloudDirty)statusCloud('☁️ 同期済み');
+ }catch(e){
+  if(cloudUser?.uid===user.uid){cloudDirty=true;pauseCloud(e.code==='unavailable'?'通信エラー・再同期してください':'同期停止・再同期してください');console.warn('同期情報:',e)}
+ }finally{cloudWriting=false;if(cloudDirty&&cloudReady)queueCloudSave()}
+}
+async function beginCloud(user){
+ if(cloudConnecting||cloudWriting)return;
+ cloudConnecting=true;cloudRetry.disabled=true;cloudUser=user;cloudReady=false;clearTimeout(cloudTimer);
+ if(cloudUnsub){cloudUnsub();cloudUnsub=null}
+ statusCloud('☁️ データを確認中…');
+ const ref=doc(db,'planners',user.uid);
+ try{
+  const snap=await getDoc(ref);
+  if(cloudUser?.uid!==user.uid)return;
+  if(snap.metadata?.fromCache){pauseCloud('接続できません・再同期してください');return}
+  const remote=snap.exists()?snap.data():null;
+  cloudRevision=remote?.revision||0;
+  const local=cloudPayload(),meta=syncMeta();let shouldUpload=false;
+  if(remote){
+   validateCloud(remote);
+   const server=normalizedPayload(remote),same=canonical(local)===canonical(server);
+   if(same){rememberSync(user.uid,cloudRevision,server)}
+   else if(!hasLocal()||(meta?.uid===user.uid&&meta.sig===signature(local))){
+    // No local edits since the last confirmed sync. Safe to load the latest server copy.
+    applyCloud(server);rememberSync(user.uid,cloudRevision,server);
+   }else if(meta?.uid===user.uid&&meta.revision===cloudRevision&&meta.sig===signature(server)){
+    // The server has not changed; only this device has new edits.
+    shouldUpload=true;
+   }else{
+    // Unknown or simultaneous edits: don't silently discard or overwrite either side.
+    const useCloud=confirm('クラウドとこの端末の内容が異なります。\n\nクラウドの内容をこの端末へ読み込みますか？\n\nOK：クラウドを優先（この端末の内容を置き換えます）\nキャンセル：端末の内容を保持して同期を停止\n\n不明な場合はキャンセルし、先にデータを書き出してください。');
+    if(!useCloud){cloudDirty=true;pauseCloud('データ確認のため同期停止');return}
+    applyCloud(server);rememberSync(user.uid,cloudRevision,server);
+   }
+  }else if(hasLocal()){
+   if(!confirm('クラウドにデータがありません。\nこの端末のデータを最初のデータとしてアップロードしますか？\n\nOK：アップロード／キャンセル：端末に保持')){cloudDirty=true;pauseCloud('データ確認のため同期停止');return}
+   shouldUpload=true;
+  }else shouldUpload=true;
+  cloudDirty=shouldUpload;cloudReady=true;
+  cloudUnsub=onSnapshot(ref,snapshot=>{
+   if(!cloudReady||!snapshot.exists()||snapshot.metadata.hasPendingWrites||snapshot.metadata.fromCache)return;
+   const data=snapshot.data(),rev=data.revision||0;
+   if(rev<=cloudRevision)return;
+   // A snapshot of this tab's own committed transaction is not a conflict.
+   if(data.writerId===writerId){cloudRevision=rev;return}
+   if(cloudDirty||cloudWriting){pauseCloud('別端末で更新あり・再同期してください');return}
+   try{applyCloud(data);cloudRevision=rev;rememberSync(user.uid,rev,normalizedPayload(data));statusCloud('☁️ 同期済み')}
+   catch(e){pauseCloud('データ確認が必要です');console.warn('同期情報:',e)}
+  },e=>{pauseCloud('接続エラー・再同期してください');console.warn('同期情報:',e)});
+  if(shouldUpload)queueCloudSave();else statusCloud('☁️ 同期済み');
+ }catch(e){pauseCloud('接続または同期エラー・再同期してください');console.warn('同期情報:',e)}
+ finally{cloudConnecting=false;cloudRetry.disabled=false}
+}
+async function login(){
+ try{await signInWithPopup(auth,new GoogleAuthProvider())}
+ catch(e){
+  if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment'){
+   try{await signInWithRedirect(auth,new GoogleAuthProvider());return}catch(err){e=err}
+  }
+  $('lockMessage').textContent='ログインできませんでした。もう一度お試しください。';console.warn('ログイン情報:',e)
+ }
+}
+$('cloudLogin').onclick=login;$('lockLogin').onclick=login;
+cloudRetry.onclick=()=>{if(cloudUser&&!cloudWriting)beginCloud(cloudUser)};
+$('cloudLogout').onclick=async()=>{if(cloudDirty||cloudWriting){if(!confirm('同期されていない変更があります。ログアウトするときは先にバックアップをおすすめします。続けますか？'))return}await signOut(auth)};
+getRedirectResult(auth).catch(e=>{$('lockMessage').textContent='ログインをもう一度お試しください。';console.warn('ログイン情報:',e)});
+onAuthStateChanged(auth,user=>{
+ if(!user){cloudUser=null;cloudReady=false;clearTimeout(cloudTimer);if(cloudUnsub){cloudUnsub();cloudUnsub=null}cloudLock.hidden=false;document.body.classList.add('locked');$('cloudLogin').hidden=false;$('cloudLogout').hidden=true;statusCloud('🔒 ログイン待ち');return}
+ cloudLock.hidden=true;document.body.classList.remove('locked');$('cloudLogin').hidden=true;$('cloudLogout').hidden=false;beginCloud(user)
+});
+
 </script></body></html>
